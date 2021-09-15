@@ -1,1 +1,1 @@
-[[http://6677@127.0.0.1:6171][www.awrcdhj.github.io]]
+[[http://6677@example:6171][https://github.com/awrcdhj/SURGE-master/raw/master/dns%20server.js]]
