@@ -1,1 +1,1 @@
-https://github.com/awrcdhj/SURGE-master.wiki[https://github.com/awrcdhj/SURGE-master/raw/master/DnspodHelper.java]
+https://github.com/awrcdhj/SURGE-master/raw/master/DnspodHelper.java[DnspodHelper.java]
