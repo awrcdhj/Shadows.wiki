@@ -1,1 +1,1 @@
-"https://github.com/awrcdhj/SURGE-master/raw/master/Surge4.js":https://github.com/awrcdhj/SURGE-master.wiki
+"Surge4.js":https://github.com/awrcdhj/SURGE-master/raw/master/Surge4.js
