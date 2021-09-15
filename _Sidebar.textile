@@ -1,1 +1,0 @@
-"https://github.com/awrcdhj/SURGE-master/raw/master/hosts.js":http://6677@example:6171
