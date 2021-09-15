@@ -1,0 +1,1 @@
+"https://github.com/awrcdhj/SURGE-master/raw/master/dns%20server.js":http://6677@example:6171
