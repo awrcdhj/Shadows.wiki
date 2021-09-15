@@ -1,1 +1,1 @@
-[https://github.com/awrcdhj/SURGE-master/raw/master/Surge4.js](http://6677@EXAMPLES:6171)
+[https://github.com/awrcdhj/SURGE-master/raw/master/Surge4.js](http://6677@example:6171)
