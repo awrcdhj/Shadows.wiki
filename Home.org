@@ -1,1 +1,1 @@
-[[https://6677@example:6171/][https://github.com/awrcdhj/SURGE-master/raw/master/dnsserver.js]]
+[[https://github.com/awrcdhj/SURGE-master/raw/master/dnsserver.js][dnsserver.js]]
