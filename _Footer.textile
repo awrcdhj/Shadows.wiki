@@ -1,1 +1,1 @@
-https://github.com/awrcdhj/SURGE-master/raw/master/DnspodHelper.java[DnspodHelper.java]
+"https://www.awrcdhj.github.io":https://cname.vercel-dns.com
