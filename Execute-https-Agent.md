@@ -1,1 +1,1 @@
-Proxyhttps = http, 127.0.0.1, 6153 ,username=443, password=always-use-connect=true, tls=true //http,127.0.0.1,80,username=443, password=always-use-connect=true
+Proxyhttps = http, 127.0.0.1, 8888 ,username=443, password=always-use-connect=true
