@@ -1,1 +1,1 @@
-Localhost
+Local host
