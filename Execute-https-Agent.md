@@ -1,1 +1,1 @@
-Proxyhttps = http, 127.0.0.1, 8888 ,username=443, password=always-use-connect=true
+Localhost
