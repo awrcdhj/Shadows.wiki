@@ -1,1 +1,1 @@
-http://6677@example:6171
+http://example/6171
